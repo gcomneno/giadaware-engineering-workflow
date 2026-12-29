@@ -40,6 +40,12 @@ routine operation.
 
 A mission is not itself a grant of unlimited authority.
 
+For research missions, the [Critical Research Contract (CRC)](critical-research-contract.md)
+adds an admission decision covering purpose, baseline, plausible
+advantage, inexpensive falsification, stop conditions, and budget.
+Evaluate it before substantive development or expansion of existing
+research; a successful technical gate does not imply practical value.
+
 ## 3. Task modes
 
 GEW distinguishes seven operational modes.
