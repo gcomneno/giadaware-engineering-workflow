@@ -67,6 +67,17 @@ o motore di orchestrazione.
 Consultare i [principi fondamentali](docs/methodology/principles.md)
 per le motivazioni e le implicazioni.
 
+## Critical Research Contract (CRC)
+
+Prima della ricerca sostanziale, definire scopo, baseline, vantaggio
+plausibile, falsificazione economica, condizioni di arresto e budget.
+La sola qualificazione tecnica non dimostra l'utilità concreta.
+Un risultato negativo supportato può giustificare l'arresto,
+non il successo del prodotto.
+
+Consultare il [Critical Research Contract](docs/methodology/critical-research-contract.md),
+un'estensione metodologica candidata.
+
 ## Ciclo di vita ingegneristico
 
 ```mermaid
@@ -126,6 +137,7 @@ e l'[Orchestration Boundary](docs/architecture/orchestration-boundary.md).
 | [Overview](docs/methodology/overview.md) | Ambito, obiettivi e identità metodologica |
 | [Principles](docs/methodology/principles.md) | Invarianti ingegneristici fondamentali |
 | [Engineering lifecycle](docs/methodology/engineering-lifecycle.md) | Missioni, specifiche, esecuzione, gate e chiusura |
+| [Critical Research Contract](docs/methodology/critical-research-contract.md) | Ammissione della ricerca, falsificazione, condizioni di arresto e budget |
 | [Authority model](docs/methodology/authority-model.md) | Autorizzazione, delega, autonomia ed escalation |
 | [Verification model](docs/methodology/verification-model.md) | Oracoli indipendenti, evidenze e correzione |
 | [Learning model](docs/methodology/learning-model.md) | Qualificazione ed evoluzione controllata della conoscenza |
