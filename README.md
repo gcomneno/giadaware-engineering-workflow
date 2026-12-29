@@ -66,6 +66,16 @@ orchestration engine.
 See the [foundational principles](docs/methodology/principles.md)
 for their rationale and implications.
 
+## Critical Research Contract (CRC)
+
+Before substantive research, establish purpose, baseline, plausible
+advantage, inexpensive falsification, stop conditions and budget.
+Technical qualification alone does not demonstrate practical value.
+A supported negative result may justify stopping, not product success.
+
+See the [Critical Research Contract](docs/methodology/critical-research-contract.md),
+a candidate methodological extension.
+
 ## Engineering lifecycle
 
 ```mermaid
@@ -122,6 +132,7 @@ and the [Orchestration Boundary](docs/architecture/orchestration-boundary.md).
 | [Overview](docs/methodology/overview.md) | Scope, objectives, and methodological identity |
 | [Principles](docs/methodology/principles.md) | Foundational engineering invariants |
 | [Engineering lifecycle](docs/methodology/engineering-lifecycle.md) | Missions, specifications, execution, gates, and closure |
+| [Critical Research Contract](docs/methodology/critical-research-contract.md) | Research admission, falsification, stop conditions, and budget |
 | [Authority model](docs/methodology/authority-model.md) | Authorization, delegation, autonomy, and escalation |
 | [Verification model](docs/methodology/verification-model.md) | Independent oracles, evidence, and correction |
 | [Learning model](docs/methodology/learning-model.md) | Qualification and controlled knowledge evolution |
