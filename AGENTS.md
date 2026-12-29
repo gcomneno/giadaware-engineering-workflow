@@ -33,6 +33,11 @@ local work.
 Use proportionate orientation rather than exhaustive
 repository inspection for every minor change.
 
+For research missions, apply the Critical Research Contract before
+substantive development or scope expansion. Challenge assumptions and
+prefer inexpensive falsification; stop at the agreed budget or stop
+condition. Preserve negative results without reframing the objective.
+
 ## 3. Authority and precedence
 
 Respect applicable platform, security, and legal constraints.
@@ -67,6 +72,7 @@ Consult the relevant public specifications:
 
 - [Foundational principles](docs/methodology/principles.md)
 - [Engineering lifecycle](docs/methodology/engineering-lifecycle.md)
+- [Critical Research Contract](docs/methodology/critical-research-contract.md)
 - [Authority model](docs/methodology/authority-model.md)
 - [Verification model](docs/methodology/verification-model.md)
 - [Learning model](docs/methodology/learning-model.md)
