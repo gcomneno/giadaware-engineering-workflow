@@ -8,6 +8,18 @@ Status: Candidate methodology
 
 [Italiano](README.it.md)
 
+**How can we make AI-assisted software development disciplined,
+controllable, verifiable, and maintainable while avoiding
+uncontrolled vibe coding?**
+
+GEW addresses this challenge through an engineering methodology
+that integrates AI agents into the software development process
+while preserving human accountability, specification quality,
+independent verification, and long-term software maintainability.
+
+Start with the [GEW Quick Start](docs/quick-start.md) to try the
+method on a small, independent project and compare approaches.
+
 ## Why GEW?
 
 AI-assisted software development introduces capabilities

@@ -8,6 +8,19 @@ Stato: Metodologia candidata
 
 [English](README.md)
 
+**Come possiamo rendere lo sviluppo software assistito
+dall'intelligenza artificiale disciplinato, controllabile,
+verificabile e manutenibile, evitando il vibe coding incontrollato?**
+
+GEW affronta questa sfida attraverso una metodologia ingegneristica
+che integra gli agenti IA nel processo di sviluppo software,
+preservando la responsabilità umana, la qualità delle specifiche,
+la verifica indipendente e la manutenibilità del software nel tempo.
+
+Inizia dalla [guida rapida a GEW](docs/quick-start.it.md) per
+sperimentare il metodo su un piccolo progetto indipendente
+e confrontare diversi approcci.
+
 ## Perché GEW?
 
 Lo sviluppo software assistito dall'intelligenza artificiale
