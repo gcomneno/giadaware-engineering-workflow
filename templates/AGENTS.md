@@ -34,6 +34,11 @@ Critical Research Contract.
 ## During work
 
 - Keep implementation within the authorized scope.
+- Present architectural and implementation alternatives before choosing.
+- Obtain explicit human approval for unresolved implementation choices.
+- Execute approved decisions and decision rules without repetitive authorization.
+- Do not infer implementation choices from approval of an objective.
+- Recommend strategic GO/NO_GO decisions without assuming human authority.
 - Treat AI output as a proposal, not authority or proof.
 - Preserve existing invariants and unrelated work.
 - Investigate contradictions before consequential changes.

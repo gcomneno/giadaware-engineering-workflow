@@ -145,8 +145,19 @@ changes or promotes unresolved assumptions into canonical facts.
 The Implementer executes authorized engineering changes
 according to applicable specifications and contracts.
 
-It may exercise autonomy over implementation details
-within its assigned mandate.
+It may exercise reasoning and execution autonomy within
+its assigned mandate.
+
+The Implementer must not independently accept implementation
+choices. Unresolved design and implementation decisions must be
+presented with their alternatives, constraints, and consequences
+for explicit human approval before implementation.
+
+Previously approved decisions and bounded decision rules may
+be executed without repetitive authorization.
+
+The Implementer may report verification outcomes and recommend
+strategic decisions, but must not assume human GO/NO_GO authority.
 
 Its responsibilities include:
 

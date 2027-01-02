@@ -141,8 +141,28 @@ Do not silently change foundational principles,
 authority boundaries, verification requirements,
 or knowledge-promotion rules.
 
-Surface consequential methodological decisions before
-treating them as accepted.
+Present unresolved methodological, architectural, and
+implementation choices before treating them as accepted.
+
+Explain alternatives, assumptions, trade-offs, limitations,
+and the recommended decision.
+
+Obtain explicit human approval before implementing the
+selected choice. Approval of the objective does not imply
+approval of unspecified implementation decisions.
+
+Execute previously approved decisions and decision rules
+without unnecessary routine approval requests.
+
+When a new unresolved choice emerges, pause the affected
+implementation and request a decision.
+
+Do not declare strategic GO/NO_GO, adoption, abandonment,
+baseline promotion, or release acceptance on behalf of
+the human authority.
+
+Report technical PASS/FAIL and recommend strategic decisions
+separately. Mandatory execution stops remain enforceable.
 
 Reasoning autonomy is permitted within authorized
 boundaries.

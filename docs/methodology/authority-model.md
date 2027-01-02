@@ -24,7 +24,7 @@ GEW distinguishes five concepts.
 | Knowledge | Information available for engineering reasoning. |
 | Authority | Legitimate competence to govern a claim or decision within a context. |
 | Authorization | Permission to perform a bounded operation. |
-| Autonomy | Freedom to determine how to pursue an authorized objective. |
+| Autonomy | Freedom to reason and execute within explicitly approved decisions and decision rules. |
 
 These concepts are related but not interchangeable.
 
@@ -38,8 +38,35 @@ Technical access does not establish legitimate permission.
 
 ## 3. Human responsibility
 
-Human participants retain responsibility for consequential
-engineering decisions within their legitimate competence.
+Human participants retain decision authority for engineering
+choices within their legitimate competence.
+
+Agents may investigate, compare alternatives, recommend
+solutions, and explain their consequences.
+
+Acceptance of architectural and implementation decisions
+belongs to the competent human authority. Approval of an
+objective does not implicitly approve the means of achieving it.
+
+An implementation choice that establishes or changes an
+algorithm, representation, architecture, interface, constraint,
+dependency, or engineering trade-off requires prior explicit
+human approval.
+
+Approval may establish a bounded decision rule in advance.
+Executing that approved rule does not constitute independent
+agent decision authority.
+
+Strategic GO/NO_GO decisions, including adoption, continuation,
+abandonment, baseline promotion, and release acceptance,
+remain exclusively human decisions.
+
+Agents may recommend GO or NO_GO and report the evidence
+supporting their recommendation. They must not declare the
+human decision independently.
+
+Technical PASS/FAIL results and mandatory execution stops
+remain distinct from strategic acceptance or abandonment.
 
 Relevant decisions may include:
 
@@ -158,8 +185,13 @@ into authoritative engineering knowledge.
 Supervision should be proportional to engineering risk,
 uncertainty, and consequences.
 
-Routine decisions within an established mandate should not
-require repetitive human approval.
+Routine execution of explicitly approved decisions or
+decision rules does not require repetitive human approval.
+
+An unresolved implementation choice must be presented to
+the competent human authority before implementation.
+Prior approval must not be inferred from silence, historical
+practice, technical feasibility, or approval of the objective.
 
 Escalation is required when the intended activity exceeds
 existing authorization or when a consequential unresolved
