@@ -96,8 +96,18 @@ Autonomy does not permit the agent to redefine that scope,
 change governing constraints, or grant itself additional
 authority.
 
-Consequential deviations require explicit resolution by
-the competent authority.
+Architectural and implementation choices require prior
+explicit approval by the competent human authority.
+
+Approval of an objective is not approval of unspecified
+implementation choices.
+
+Routine execution of approved decisions remains permitted
+within its established scope.
+
+Technical verification outcomes do not constitute human
+acceptance. Strategic GO/NO_GO decisions remain exclusively
+with the competent human authority.
 
 ## GEW-I008 — Verified once does not imply universally valid
 
